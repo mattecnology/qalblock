@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QalbLock — Foreground Service (specialUse) Demo Video</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #081C1D;
+      color: #F8F5EE;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 28px 16px 48px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; color: #E4C882; font-size: 1.5rem; }
+    p { max-width: 640px; color: #B7D2CE; margin: 0 0 20px; line-height: 1.5; }
+    video {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 20px;
+      border: 2px solid #C8A252;
+      background: #000;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    a {
+      margin-top: 18px;
+      color: #E4C882;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>QalbLock — FOREGROUND_SERVICE_SPECIAL_USE Demo</h1>
+  <p>
+    Demonstrates the user-visible ongoing shield notification (<code>AppMonitorService</code>),
+    immediate interception of a protected app via <code>UsageStatsManager</code> (no <code>AccessibilityService</code>),
+    mindful Dhikr completion, and returning safely to the Home screen.
+  </p>
+  <video controls autoplay muted playsinline loop>
+    <source src="fgs_demo.mp4" type="video/mp4" />
+  </video>
+  <a href="fgs_demo.mp4">Direct MP4 Download / Playback (fgs_demo.mp4)</a>
+</body>
+</html>
